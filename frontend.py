@@ -2,7 +2,7 @@ import gradio as gr
 import requests
 import os
 
-FASTAPI_URL = "https://ct-backend-z1yn.onrender.com/explain"
+FASTAPI_URL = "https://ct-backend-5gnx.onrender.com.com/chat"
 
 
 def explain(code):
